@@ -2,6 +2,11 @@
 
 **Astronomy Club · 4-week winter project · freshmen to seniors · no experience required**
 
+Name: Ananya Date
+Goal: Creating a pipeline to download brightness curves from NASA's MAST archive and find radius of the planet by using depth of transit, then apply this pipeline to fake planets to verify the process.
+Target: to be chosen
+
+Instructions(for reference):  
 Find a planet in NASA data, measure it, and then measure how good *you* are at finding planets.
 
 Over four weeks you will build your own pipeline. It downloads Kepler/TESS light curves from
